@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "517659275343",
+    "firebase_url": "https://daftar-belanja-2327240011-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "daftar-belanja-2327240011",
+    "storage_bucket": "daftar-belanja-2327240011.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517659275343:android:691329d4933ac93ec47a3a",
+        "android_client_info": {
+          "package_name": "com.example.daftar_belanja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANN5boKZJVzeQFFjWKGmfdlhHgyivfAg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
